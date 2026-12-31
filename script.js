@@ -50,7 +50,6 @@ function reveal() {
   song.muted = false;
   song.play().catch(() => {
     label();
-    $("open").textContent = "Tap to play our song 🎵";
   });
   burst(30);
 }
@@ -79,7 +78,7 @@ setInterval(tick, 1000);
 setInterval(heart, 900);
 
 // Add or remove file names here
-const photos = ["photo1.jpeg", "photo2.jpeg", "photo3.jpeg", "photo4.jpeg",];
+const photos = ["photo1.jpeg", "photo2.jpeg", "photo3.jpeg", "photo4.jpeg"];
 const loaded = [];
 let current = 0;
 
