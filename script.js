@@ -78,7 +78,7 @@ setInterval(tick, 1000);
 setInterval(heart, 900);
 
 // Add or remove file names here
-const photos = ["photo1.jpg", "photo2.jpg", "photo3.jpg"];
+const photos = ["photo1.jpg", "photo2.jpg", "photo3.jpg", "photo4.jpg"];
 const loaded = [];
 let current = 0;
 
