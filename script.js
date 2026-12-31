@@ -43,6 +43,7 @@ $("music").addEventListener("click", () => song.paused ? song.play() : song.paus
 
 // Runs when the countdown ends
 function reveal() {
+  document.querySelector("figure").hidden = false;
   $("letter").hidden = false;
   $("music").hidden = false;
   $("open").textContent = "Send me more love 💗";
@@ -78,7 +79,7 @@ setInterval(tick, 1000);
 setInterval(heart, 900);
 
 // Add or remove file names here
-const photos = ["photo1.jpg", "photo2.jpg", "photo3.jpg", "photo4.jpg"];
+const photos = ["photo1.jpeg", "photo2.jpeg", "photo3.jpeg", "photo4.jpeg",];
 const loaded = [];
 let current = 0;
 
